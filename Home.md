@@ -5,4 +5,4 @@ This project is an introduction to the Beagle Bone Black (BBB) board. I followed
 
 ## Layout
 [Documentation](https://github.com/ajaymudunuri/BeagleBoneBlack_HelloWorld/wiki/Documentation)
-[Tips & Tricks](https://github.com/ajaymudunuri/BeagleBoneBlack_HelloWorld/wiki/Tips & Tricks)
+[Tips & Tricks](https://github.com/ajaymudunuri/BeagleBoneBlack_HelloWorld/wiki/Tips-&-Tricks)
